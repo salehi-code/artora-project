@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+    <head>
+        <title>ارتباط با آرتورا </title>
+    </head>
+    <body>
+        <header>
+           <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="contacts.html">Contact</a>
+        </nav>
+        <h1>ارتباط با آرتورا</h1>  
+        <section>
+        </header>
+     
+            <h2>راه های ارتباطی</h2>
+            <p>ایمیل : <a href="mailto : contact@artora.com" > contact@artora.com</a></p>
+            <p>تلفن : 12345678_021</p>
+            <p>روش ترجیحی تماس</p>
+            <input type="radio" id="email-contact" name="contact-method" value="email"checked>
+            <label for="email-contact">ایمیل</label>
+
+            <input type="radio" id="phone-contact" name="contact-method" value="phone">
+            <label for="phone-contact" >تلفن</label>
+        </section>
+        <section>
+            <h2>ارسال پیام</h2>
+            <p>برای پرسش درباره محصولات ،دریافت راهنمایی یا پیشنهاد همکاری،میتوانید فرم زیر را تکمیل کنید.</p>
+            <form>
+
+                <label for="name">نام :</label>
+                <input type="text" id="name" name="name" required placeholder="نام خود را وارد کنید">
+                <label for="email" >ایمیل :</label>
+                <input type="email" id="email" name="email" required placeholder="ایمیل خود را وارد کنید">
+                <label for="phone">شماره تلفن :</label>
+                <input type="tel" id="phone" name="phone" placeholder="شماره تلفن خود را وارد کنید" >
+                <label for="subject">موضوع پیام</label>
+
+                <select id="subject" name="subject" >
+                <option value="product-question" selected>پرسش درباره محصول</option>
+                <option value="support">پشتیبانی</option>
+                <option value="collaboration">همکاری با آرتورا</option>
+                <option value="other">سایر</option>
+                </select>
+
+                <label for="message">پیام :</label>
+                <textarea id="message" name="message" required placeholder="پیام خود را وارد کنید"></textarea>
+                <button type="submit" >ارسال پیام</button>
+             </form>
+        </section>
+    </body>
+</html>
